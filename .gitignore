@@ -1,0 +1,39 @@
+# Node dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Databases & local configs
+*.db
+*.sqlite3
+.env
+.env.*
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
